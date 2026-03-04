@@ -1,9 +1,9 @@
 import './App.css';
-import RestBasic from './rest-basic';
+import FormPost from './form-post';
 
 function App() {
   return (
-    <RestBasic/>
+    <FormPost/>
   );
 }
 
